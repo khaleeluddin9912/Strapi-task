@@ -1,61 +1,54 @@
-# 🚀 Getting started with Strapi
+# Strapi Local Setup
 
-Strapi comes with a full featured [Command Line Interface](https://docs.strapi.io/dev-docs/cli) (CLI) which lets you scaffold and manage your project in seconds.
-
-### `develop`
-
-Start your Strapi application with autoReload enabled. [Learn more](https://docs.strapi.io/dev-docs/cli#strapi-develop)
-
-```
-npm run develop
-# or
-yarn develop
-```
-
-### `start`
-
-Start your Strapi application with autoReload disabled. [Learn more](https://docs.strapi.io/dev-docs/cli#strapi-start)
-
-```
-npm run start
-# or
-yarn start
-```
-
-### `build`
-
-Build your admin panel. [Learn more](https://docs.strapi.io/dev-docs/cli#strapi-build)
-
-```
-npm run build
-# or
-yarn build
-```
-
-## ⚙️ Deployment
-
-Strapi gives you many possible deployment options for your project including [Strapi Cloud](https://cloud.strapi.io). Browse the [deployment section of the documentation](https://docs.strapi.io/dev-docs/deployment) to find the best solution for your use case.
-
-```
-yarn strapi deploy
-```
-
-## 📚 Learn more
-
-- [Resource center](https://strapi.io/resource-center) - Strapi resource center.
-- [Strapi documentation](https://docs.strapi.io) - Official Strapi documentation.
-- [Strapi tutorials](https://strapi.io/tutorials) - List of tutorials made by the core team and the community.
-- [Strapi blog](https://strapi.io/blog) - Official Strapi blog containing articles made by the Strapi team and the community.
-- [Changelog](https://strapi.io/changelog) - Find out about the Strapi product updates, new features and general improvements.
-
-Feel free to check out the [Strapi GitHub repository](https://github.com/strapi/strapi). Your feedback and contributions are welcome!
-
-## ✨ Community
-
-- [Discord](https://discord.strapi.io) - Come chat with the Strapi community including the core team.
-- [Forum](https://forum.strapi.io/) - Place to discuss, ask questions and find answers, show your Strapi project and get feedback or just talk with other Community members.
-- [Awesome Strapi](https://github.com/strapi/awesome-strapi) - A curated list of awesome things related to Strapi.
+## Project Overview
+This project demonstrates the local setup of **Strapi CMS**, including running the application, exploring the folder structure, and creating a sample content type for demonstration purposes.
 
 ---
 
-<sub>🤫 Psst! [Strapi is hiring](https://strapi.io/careers).</sub>
+## Tech Stack / Tools Used
+- **Strapi CMS** – Headless Content Management System  
+- **Node.js & npm** – To run Strapi locally  
+- **Git & GitHub** – Version control and repository hosting  
+
+---
+
+## Project Setup Instructions
+
+### 1. Clone the Strapi Repository
+```bash
+git clone https://github.com/strapi/strapi.git
+cd strapi
+2. Install Dependencies
+bash
+Copy code
+npm install
+3. Run Strapi Locally
+bash
+Copy code
+npm run develop
+Access the Admin Panel at: http://localhost:1337/admin
+
+4. Explore the Project Folder Structure
+/api – Contains content types and API definitions
+
+/config – Configuration for database, server, and environment
+
+/extensions – Custom plugins or extensions
+
+5. Create a Sample Content Type
+Example: Articles with fields:
+
+Title (Text)
+
+Content (Rich Text)
+
+Published (Boolean)
+
+Verify CRUD operations in Admin Panel
+
+Notes
+Ensure Node.js and npm are installed before running Strapi
+
+Admin panel can be accessed via http://localhost:1337/admin
+
+The project can be extended by adding more content types or plugins as needed
